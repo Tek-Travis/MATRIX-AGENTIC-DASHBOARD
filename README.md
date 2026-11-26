@@ -1,5 +1,7 @@
-MATRIX DASHBOARD — COMPLETE THREE-FILE BUILD
-PARALLEL ORACLE + TOP ZION ACTIVITY
+<img width="2560" height="1080" alt="Screenshot 2026-11-26 103118" src="https://github.com/user-attachments/assets/f93da440-e9c5-4a56-ad2e-c0774bb74abb" />
+
+
+MATRIX DASHBOARD 
 
 INSTALL
 Back up your current dashboard folder. Extract these complete replacements into
